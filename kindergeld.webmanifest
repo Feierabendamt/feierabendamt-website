@@ -1,0 +1,26 @@
+{
+  "id": "/kindergeld-auszahlungstermine",
+  "name": "Feierabendamt Kindergeld-Termine",
+  "short_name": "Kindergeld",
+  "description": "Kindergeld- und Kinderzuschlagstermine nach Endziffer",
+  "lang": "de",
+  "start_url": "/kindergeld-auszahlungstermine",
+  "scope": "/kindergeld-auszahlungstermine",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#1f3b34",
+  "icons": [
+    {
+      "src": "/kindergeld-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/kindergeld-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
