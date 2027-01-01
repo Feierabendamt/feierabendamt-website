@@ -30,3 +30,14 @@ Quelle öffnen, Geltungsdatum und Aussagen abgleichen, Änderungen dokumentieren
 | kinderarzt-vollmacht.html | §§ 630d, 1628, 1687, 1687b BGB; § 203 StGB; BGH XII ZB 157/16; Familienportal zu Entscheidungsbefugnissen und Trennung; BMG eGK | Amtliche Quellen am 28.12.2026 im Inhalt abgeglichen; Impfungen, Schweigepflicht und Einwilligung präzisiert. Keine anwaltliche oder ärztliche Einzelfallprüfung | Vor Freigabe, danach quartalsweise |
 | ferienplanung-getrennte-eltern.html | §§ 1628, 1684, 1687 BGB; § 18 Abs. 3 SGB VIII; Familienportal; Bundespolizei; Bundesportal Reisedokumente; Auswärtiges Amt Minderjährige; KMK und Schulministerium NRW | Amtliche Quellen am 28.12.2026 im Inhalt abgeglichen; Sorgerecht und Reiseunterlagen getrennt, Quellenlinks aktualisiert. Keine anwaltliche Einzelfallprüfung | Vor Freigabe, danach quartalsweise |
 | kindergeld-auszahlungstermine.html | https://www.arbeitsagentur.de/familie-und-kinder/auszahlungstermine | 120 Überweisungstermine für 2027 (Endziffern 0–9) am 29.12.2026 mit der Familienkasse abgeglichen | Quartalsweise und bei Veröffentlichung des neuen Jahresplans |
+
+
+## Ergänzungen zum Jahreswechsel 2027
+
+| Seite | Quelle | Prüfstand | Nächste Prüfung |
+|---|---|---|---|
+| unterhalt.html | https://www.olg-duesseldorf.nrw.de/infos/Duesseldorfer_Tabelle/Tabelle-2027/DT_2027.pdf | 01.01.2027: Bedarf und Zahlbeträge für alle 15 Einkommensgruppen und drei Altersstufen der Minderjährigen abgeglichen; Selbstbehalte und Kindergeldbasis geprüft. 2026-Vergleich entfernt. | Bei amtlicher Änderung, 04.01.2027 Quellenabgleich |
+| finanzen.html#kinderzuschlag-2027 | https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen/kinderzuschlag-anspruch-hoehe-dauer | 01.01.2027: Höchstbetrag und mögliche rückwirkende Anpassung abgeglichen | Bei gesetzlicher Änderung, danach quartalsweise |
+| finanzen.html#fruehstartrente-2027 | https://www.bundesfinanzministerium.de/neue-altersvorsorge/fruehstartrente/start.html; https://recht.bund.de/eli/bund/bgbl-1/2026/371 | 01.01.2027: Förderung, Startjahrgänge und Zweckbindung abgeglichen; keine individuelle Anlageberatung | Quartalsweise und bei Änderungen |
+| beruf.html#minijob-2027 | https://magazin.minijob-zentrale.de/minijob-2027-alle-aenderungen/ | 01.01.2027: Mindestlohn, Verdienstgrenze und rechnerische Arbeitszeit abgeglichen | Bei Änderungen und zum Jahreswechsel |
+| gesundheit.html#zuzahlungen-2027 | https://www.gesetze-im-internet.de/sgb_5/__61.html; https://www.gesetze-im-internet.de/sgb_5/__62.html; https://www.gesetze-im-internet.de/sgb_5/__39.html; https://www.gesetze-im-internet.de/sgb_5/__31.html; https://recht.bund.de/bgbl/1/2026/228/VO.html | 01.01.2027: aktuelle §61-Fassung, Belastungsgrenze, Alter und stationäre Höchstdauer abgeglichen; keine individuelle Medizin-/Rechtsprüfung | Quartalsweise und bei Änderungen |
